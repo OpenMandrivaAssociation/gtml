@@ -1,10 +1,10 @@
 Summary:	An html preprocessor 
 Name:		gtml
 Version:	3.5.4
-Release:	20
+Release:	21
 License:	GPLv2+
 Group:		Text tools
-Url:		https://www.lifl.fr/~beaufils/gtml/
+Url:		https://github.com/pronovic/gtml
 Source0:	%{name}-%{version}.tar.bz2
 Buildarch:	noarch
 
